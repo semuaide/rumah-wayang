@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "cover": "01.jpg",
+    "title": "Coraline",
+    "author": "Neil Gaiman",
+    "category": "Dongeng Gelap",
+    "summary": "Coraline Jones pindah ke rumah tua yang membosankan, lalu menemukan pintu kecil yang membuka jalan ke dunia lain. Di sana ada Ibu dan Ayah Lain yang tampak lebih perhatian, tetapi matanya berupa kancing hitam. Semakin lama Coraline tinggal, semakin jelas bahwa dunia itu ingin menahannya selamanya. Ia harus memakai keberanian dan kecerdikan untuk menyelamatkan orang tuanya serta jiwa anak-anak yang pernah terjebak.",
+    "chapters": [
+      {
+        "title": "Pintu Kecil di Balik Lemari",
+        "summary": "Coraline menjelajahi rumah barunya dan menemukan pintu bata yang hanya terbuka ke lorong gelap. Rasa ingin tahunya lebih besar daripada peringatan ibunya.",
+        "takeaway": "Rasa ingin tahu membuka pintu, tetapi tidak semua pintu aman dilewati."
+      },
+      {
+        "title": "Ibu Lain yang Terlalu Baik",
+        "summary": "Di seberang lorong, rumah itu mirip rumahnya, tetapi lebih hangat dan penuh permainan. Ibu Lain memasak makanan kesukaan Coraline dan meminta ia tinggal.",
+        "takeaway": "Kebaikan yang berlebihan bisa menjadi umpan."
+      },
+      {
+        "title": "Mata Kancing",
+        "summary": "Coraline melihat mata kancing hitam dan memahami bahwa dunia itu palsu. Ia menolak tawaran untuk menjahit kancing ke matanya sendiri.",
+        "takeaway": "Menolak kehilangan diri sendiri adalah bentuk keberanian."
+      },
+      {
+        "title": "Orang Tua yang Hilang",
+        "summary": "Ketika orang tua sungguhannya lenyap, Coraline kembali ke dunia lain meski takut. Ia sadar hanya dirinya yang bisa mencari mereka.",
+        "takeaway": "Cinta membuat seseorang kembali ke tempat yang paling ditakutinya."
+      },
+      {
+        "title": "Jiwa Anak-Anak",
+        "summary": "Tiga anak hantu meminta Coraline menemukan mata mereka yang disembunyikan. Mereka pernah kalah oleh Ibu Lain dan terperangkap.",
+        "takeaway": "Mendengarkan korban lama membantu mengenali bahaya yang sama."
+      },
+      {
+        "title": "Kunci dan Keberanian",
+        "summary": "Coraline menantang Ibu Lain dalam permainan mencari, lalu mengunci jalan di antara dua dunia. Ia pulang dengan orang tuanya dan belajar menghargai rumah yang biasa.",
+        "takeaway": "Rumah yang sederhana menjadi berharga setelah kita hampir kehilangannya."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "cover": "02.jpg",
+    "title": "The Ocean at the End of the Lane",
+    "author": "Neil Gaiman",
+    "category": "Dongeng Gelap",
+    "summary": "Seorang pria dewasa kembali ke kampung halamannya dan teringat peristiwa masa kecil di sebuah pertanian di ujung jalan. Di sana tinggal Lettie Hempstock dan keluarganya, yang menyebut kolam bebek mereka sebagai samudra. Kenangan itu membuka kembali kisah tentang makhluk yang menyusup ke rumahnya dan persahabatan yang melindunginya. Novel ini berbicara tentang ingatan, ketakutan anak, dan harga sebuah pengorbanan.",
+    "chapters": [
+      {
+        "title": "Kembali ke Ujung Jalan",
+        "summary": "Narator menghadiri pemakaman lalu menyetir ke rumah masa kecilnya. Kolam di pertanian Hempstock membangkitkan ingatan yang lama terkubur.",
+        "takeaway": "Tempat lama bisa menyimpan cerita yang belum selesai."
+      },
+      {
+        "title": "Tamu yang Datang dari Jauh",
+        "summary": "Seorang penyewa kamar bunuh diri dan membangunkan sesuatu yang lapar dari luar dunia. Anak laki-laki itu menjadi saksi kejadian yang tidak dipahami orang dewasa.",
+        "takeaway": "Anak-anak sering melihat bahaya yang diabaikan orang dewasa."
+      },
+      {
+        "title": "Keluarga Hempstock",
+        "summary": "Lettie, ibunya, dan neneknya tampak seperti petani biasa, tetapi mereka menjaga batas antara dunia. Mereka membawa anak itu ke tempat aman.",
+        "takeaway": "Perlindungan sejati sering datang dari orang yang tampak sederhana."
+      },
+      {
+        "title": "Pengasuh yang Menyusup",
+        "summary": "Makhluk bernama Ursula Monkton masuk ke rumah sebagai pengasuh dan menguasai ayahnya. Rumah yang seharusnya aman berubah menjadi tempat ancaman.",
+        "takeaway": "Ketakutan terbesar kadang memakai wajah yang dikenal."
+      },
+      {
+        "title": "Samudra di Kolam Bebek",
+        "summary": "Lettie menjelaskan bahwa kolam itu adalah samudra bagi yang tahu cara melihatnya. Anak itu harus percaya pada hal yang tidak masuk akal agar selamat.",
+        "takeaway": "Imajinasi bisa menjadi cara bertahan, bukan sekadar khayalan."
+      },
+      {
+        "title": "Pengorbanan di Tepi Air",
+        "summary": "Lettie menghadapi makhluk itu dan membayar harga yang besar. Bertahun-tahun kemudian, narator memahami bahwa ia pernah diselamatkan oleh persahabatan itu.",
+        "takeaway": "Beberapa kebaikan baru kita pahami setelah waktu berlalu."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "cover": "03.jpg",
+    "title": "American Gods",
+    "author": "Neil Gaiman",
+    "category": "Mitologi Modern",
+    "summary": "Shadow Moon bebas dari penjara dan mendapati istrinya telah meninggal. Ia menerima pekerjaan dari pria misterius bernama Wednesday, yang ternyata adalah dewa lama. Di Amerika, dewa-dewa kuno yang dibawa para imigran melemah karena dilupakan, sementara dewa baru seperti media dan teknologi semakin kuat. Shadow terseret ke dalam perang keyakinan yang mempertanyakan apa yang sebenarnya disembah manusia.",
+    "chapters": [
+      {
+        "title": "Kepulangan Shadow",
+        "summary": "Shadow keluar dari penjara lebih awal karena kematian istrinya. Di pesawat ia bertemu Wednesday yang menawarkan pekerjaan sebagai pengawal.",
+        "takeaway": "Kehilangan bisa membuat seseorang menerima jalan yang tidak ia rencanakan."
+      },
+      {
+        "title": "Dewa yang Dilupakan",
+        "summary": "Wednesday mengumpulkan dewa-dewa lama dari berbagai budaya yang hidup tersembunyi di Amerika. Mereka marah karena manusia beralih pada berhala baru.",
+        "takeaway": "Yang dilupakan tidak selalu hilang; kadang ia hanya menunggu."
+      },
+      {
+        "title": "Kota di Atas Danau",
+        "summary": "Shadow tinggal di Lakeside, kota kecil yang tampak damai tetapi menyimpan ritual gelap. Ia mulai melihat bahwa ketenangan bisa dibeli dengan korban.",
+        "takeaway": "Kedamaian sebuah tempat perlu ditanya: siapa yang membayarnya?"
+      },
+      {
+        "title": "Dewa Baru",
+        "summary": "Media, teknologi, dan pasar muncul sebagai kekuatan yang menuntut perhatian manusia. Perang bukan hanya soal senjata, tetapi soal siapa yang dipercaya.",
+        "takeaway": "Apa yang kita beri perhatian setiap hari membentuk kekuatan di sekitar kita."
+      },
+      {
+        "title": "Pohon Dunia",
+        "summary": "Shadow mengalami penglihatan, kematian, dan perjalanan ke dunia roh. Ia belajar bahwa Wednesday memakai orang lain untuk rencananya sendiri.",
+        "takeaway": "Pemimpin yang memikat tetap harus dilihat dari tindakannya."
+      },
+      {
+        "title": "Kebenaran di Balik Perang",
+        "summary": "Shadow mengungkap bahwa konflik para dewa diatur agar kedua pihak saling menguntungkan penggeraknya. Ia memilih menghentikan pertumpahan darah.",
+        "takeaway": "Memahami permainan yang tersembunyi memberi kebebasan untuk tidak ikut bermain."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "cover": "04.jpg",
+    "title": "The Graveyard Book",
+    "author": "Neil Gaiman",
+    "category": "Dongeng Gelap",
+    "summary": "Seorang bayi selamat dari pembunuhan keluarganya dan merangkak ke pemakaman di bukit. Para hantu mengangkatnya, memberinya nama Nobody Owens, dan mengajarinya hidup di antara kuburan. Bod tumbuh dengan kemampuan khas penghuni makam, tetapi pembunuh yang mencarinya belum menyerah. Kisah ini lembut sekaligus gelap, tentang keluarga yang dipilih dan keberanian tumbuh dewasa.",
+    "chapters": [
+      {
+        "title": "Bayi di Pemakaman",
+        "summary": "Seorang pembunuh bernama Jack menghabisi sebuah keluarga, tetapi bayi mereka lolos ke kuburan. Hantu pasangan Owens memutuskan merawatnya.",
+        "takeaway": "Keluarga bisa terbentuk dari mereka yang memilih menjaga kita."
+      },
+      {
+        "title": "Nama Nobody",
+        "summary": "Bod dibesarkan oleh komunitas hantu dan diberi kebebasan pemakaman. Silas, penjaga yang bukan manusia dan bukan hantu, menjadi pelindungnya.",
+        "takeaway": "Batas antara dunia bisa dijaga oleh sosok yang tidak sepenuhnya milik salah satunya."
+      },
+      {
+        "title": "Pelajaran dari yang Telah Pergi",
+        "summary": "Bod belajar menghilang, menakut-nakuti, dan membaca nisan. Setiap penghuni makam membawa kisah hidup yang berbeda.",
+        "takeaway": "Setiap nama di batu nisan pernah menjadi kehidupan yang utuh."
+      },
+      {
+        "title": "Persahabatan dengan yang Hidup",
+        "summary": "Bod berteman dengan Scarlett, gadis manusia yang suatu hari kembali ke kota. Persahabatan itu mengingatkannya bahwa ia milik dua dunia.",
+        "takeaway": "Tumbuh dewasa berarti belajar hidup di antara dunia yang berbeda."
+      },
+      {
+        "title": "Jack di Gerbang",
+        "summary": "Kelompok Jack menemukan jejak Bod dan masuk ke pemakaman. Bod harus memakai semua pelajaran hantu untuk melindungi diri dan temannya.",
+        "takeaway": "Pelajaran yang tampak aneh bisa menjadi penyelamat di saat genting."
+      },
+      {
+        "title": "Meninggalkan Bukit",
+        "summary": "Setelah ancaman berakhir, Bod menyadari waktunya hidup di dunia manusia. Ia meninggalkan pemakaman dengan bekal kasih dari mereka yang membesarkannya.",
+        "takeaway": "Perpisahan bisa menjadi tanda bahwa kita siap melangkah."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "cover": "05.jpg",
+    "title": "Circe",
+    "author": "Madeline Miller",
+    "category": "Mitologi",
+    "summary": "Circe adalah putri Helios yang dianggap lemah di antara para dewa karena suaranya seperti manusia. Ia menemukan kekuatan sihir dari tumbuh-tumbuhan dan diasingkan ke pulau Aiaia. Di sana ia mengubah musuh menjadi hewan, menjamu Odysseus, dan menghadapi akibat dari kekuatannya. Novel ini menuturkan mitologi Yunani dari sudut perempuan yang memilih menjadi dirinya sendiri.",
+    "chapters": [
+      {
+        "title": "Anak yang Tidak Diinginkan",
+        "summary": "Circe tumbuh di istana Helios dan diejek karena tidak secemerlang dewa lain. Ia merawat Prometheus dan melihat ketidakadilan para dewa.",
+        "takeaway": "Nilai seseorang tidak ditentukan oleh tepuk tangan keluarganya."
+      },
+      {
+        "title": "Penemuan Sihir",
+        "summary": "Circe menemukan bahwa ia dapat mengubah wujud makhluk dengan ramuan. Kekuatan itu membuat para dewa takut dan berujung pada pengasingan.",
+        "takeaway": "Kekuatan yang tidak dipahami sering dianggap ancaman."
+      },
+      {
+        "title": "Pulau Aiaia",
+        "summary": "Di pulau terpencil, Circe belajar meramu, menenun, dan hidup mandiri. Kesunyian menjadi tempat ia membentuk dirinya.",
+        "takeaway": "Pengasingan dapat berubah menjadi ruang untuk belajar."
+      },
+      {
+        "title": "Tamu yang Berbahaya",
+        "summary": "Pelaut yang datang ke pulaunya tidak selalu berniat baik. Circe memakai sihir untuk melindungi diri dari kekerasan.",
+        "takeaway": "Melindungi diri bukan kejahatan ketika dunia tidak adil."
+      },
+      {
+        "title": "Odysseus di Meja Makan",
+        "summary": "Odysseus datang dan tinggal cukup lama untuk membuat Circe mengenal kelembutan dan tipu daya manusia. Hubungan itu meninggalkan jejak panjang.",
+        "takeaway": "Pertemuan singkat bisa mengubah arah hidup."
+      },
+      {
+        "title": "Memilih Dunia Manusia",
+        "summary": "Circe menghadapi dewa, monster, dan anaknya sendiri, lalu memutuskan jalan yang tidak didikte Olympus. Ia memilih kehidupan yang ia bangun sendiri.",
+        "takeaway": "Kebebasan sejati adalah memilih bentuk hidup sendiri."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "cover": "06.jpg",
+    "title": "The Song of Achilles",
+    "author": "Madeline Miller",
+    "category": "Mitologi",
+    "summary": "Patroclus, pangeran yang dibuang, tumbuh bersama Achilles, putra dewi laut yang diramalkan menjadi pejuang terbesar. Persahabatan mereka berubah menjadi cinta yang setia di tengah latihan perang dan ramalan. Ketika Perang Troya pecah, kehormatan, kemarahan, dan takdir menyeret keduanya ke medan yang kejam. Novel ini menceritakan Iliad melalui mata Patroclus.",
+    "chapters": [
+      {
+        "title": "Pangeran yang Dibuang",
+        "summary": "Patroclus diasingkan setelah kecelakaan yang menewaskan seorang anak. Di istana Peleus ia bertemu Achilles yang tenang dan luar biasa.",
+        "takeaway": "Orang yang tersisih bisa menemukan rumah pada persahabatan."
+      },
+      {
+        "title": "Murid Chiron",
+        "summary": "Keduanya belajar pada kentaur Chiron di gunung. Patroclus melihat kelembutan Achilles di balik bakat perangnya.",
+        "takeaway": "Kehebatan tidak harus menghapus kelembutan."
+      },
+      {
+        "title": "Ramalan Thetis",
+        "summary": "Thetis, ibu Achilles, meremehkan Patroclus dan ingin memisahkan mereka. Takdir perang mulai mendekat.",
+        "takeaway": "Cinta sering diuji oleh mereka yang ingin mengatur takdir."
+      },
+      {
+        "title": "Berangkat ke Troya",
+        "summary": "Achilles memilih kemuliaan di Troya, dan Patroclus ikut meski bukan pejuang ulung. Perang memperlihatkan harga dari nama besar.",
+        "takeaway": "Kemuliaan yang dijanjikan perang selalu punya harga manusia."
+      },
+      {
+        "title": "Kemarahan Achilles",
+        "summary": "Perselisihan dengan Agamemnon membuat Achilles menarik diri dari pertempuran. Patroclus melihat prajurit menderita akibat harga diri para pemimpin.",
+        "takeaway": "Harga diri pemimpin bisa dibayar oleh orang yang tidak bersalah."
+      },
+      {
+        "title": "Lagu yang Tersisa",
+        "summary": "Patroclus maju berperang demi menyelamatkan orang lain dan gugur. Achilles hancur, dan kisah mereka bertahan sebagai lagu tentang cinta dan kehilangan.",
+        "takeaway": "Yang dikenang bukan hanya kemenangan, tetapi kesetiaan."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "cover": "07.jpg",
+    "title": "Norse Mythology",
+    "author": "Neil Gaiman",
+    "category": "Mitologi",
+    "summary": "Neil Gaiman menuturkan kembali mitos Nordik tentang Odin, Thor, Loki, dan dunia yang berujung pada Ragnarok. Kisahnya bergerak dari penciptaan, tipu daya para dewa, hingga kehancuran yang telah diramalkan. Nada ceritanya jernih, lucu, dan gelap sekaligus. Buku ini memperkenalkan mitologi Norse sebagai drama tentang keberanian, kelicikan, dan kefanaan.",
+    "chapters": [
+      {
+        "title": "Sebelum Dunia Ada",
+        "summary": "Dari pertemuan api dan es lahir Ymir, lalu dunia dibentuk dari tubuhnya. Para dewa mulai menata langit, bumi, dan manusia.",
+        "takeaway": "Mitos penciptaan sering lahir dari benturan kekuatan yang berlawanan."
+      },
+      {
+        "title": "Odin dan Harga Pengetahuan",
+        "summary": "Odin mengorbankan mata dan kenyamanan demi kebijaksanaan. Ia tahu Ragnarok akan datang, tetapi tetap mencari cara menghadapinya.",
+        "takeaway": "Pengetahuan sejati sering menuntut pengorbanan."
+      },
+      {
+        "title": "Palu Thor",
+        "summary": "Thor kehilangan Mjolnir dan harus menyamar untuk merebutnya kembali. Kekuatan besar tidak selalu menyelesaikan masalah tanpa akal.",
+        "takeaway": "Keberanian kadang perlu ditemani kecerdikan."
+      },
+      {
+        "title": "Tipu Daya Loki",
+        "summary": "Loki membantu sekaligus mencelakai para dewa dengan kelicikannya. Ia adalah sahabat, pengacau, dan kelak musuh.",
+        "takeaway": "Sosok yang memikat bisa membawa pertolongan dan bencana."
+      },
+      {
+        "title": "Kematian Baldr",
+        "summary": "Baldr yang dicintai tewas karena tipu daya Loki dan kesalahan yang tampak kecil. Kesedihan para dewa menandai awal keruntuhan.",
+        "takeaway": "Kehilangan satu kebaikan dapat mengguncang seluruh dunia."
+      },
+      {
+        "title": "Ragnarok",
+        "summary": "Para dewa dan raksasa bertempur hingga dunia terbakar dan tenggelam. Setelah itu, dunia baru muncul dan beberapa yang selamat memulai lagi.",
+        "takeaway": "Akhir sebuah dunia dapat menjadi awal cerita lain."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "cover": "08.jpg",
+    "title": "Grimm's Fairy Tales",
+    "author": "Jacob & Wilhelm Grimm",
+    "category": "Dongeng Gelap",
+    "summary": "Kumpulan dongeng Grimm menghimpun cerita rakyat Jerman seperti Hansel dan Gretel, Rapunzel, Cinderella, dan Serigala dan Tujuh Anak Kambing. Banyak kisahnya lebih gelap daripada versi modern: hutan berbahaya, perjanjian licik, dan hukuman yang keras. Di baliknya ada pelajaran tentang kecerdikan, kesabaran, dan keberanian anak menghadapi dunia orang dewasa. Buku ini menjadi sumber penting folklor Eropa.",
+    "chapters": [
+      {
+        "title": "Hansel dan Gretel",
+        "summary": "Dua bersaudara ditinggalkan di hutan dan menemukan rumah roti milik penyihir. Gretel memakai akal untuk menyelamatkan mereka berdua.",
+        "takeaway": "Kecerdikan bisa mengalahkan bahaya yang lebih besar."
+      },
+      {
+        "title": "Rapunzel",
+        "summary": "Rapunzel dikurung di menara karena perjanjian orang tuanya. Rambut panjangnya menjadi jalan masuk sekaligus lambang keterasingan.",
+        "takeaway": "Janji yang dibuat tanpa persetujuan anak dapat merampas kebebasannya."
+      },
+      {
+        "title": "Cinderella",
+        "summary": "Cinderella diperlakukan buruk oleh ibu dan saudara tirinya, tetapi tetap bertahan. Pertolongan datang, dan ketidakadilan akhirnya terlihat.",
+        "takeaway": "Kesabaran bukan berarti menerima penghinaan selamanya."
+      },
+      {
+        "title": "Serigala dan Tujuh Anak Kambing",
+        "summary": "Induk kambing memperingatkan anak-anaknya tentang serigala yang menyamar. Yang lengah membuka pintu, dan induknya harus menyelamatkan mereka.",
+        "takeaway": "Peringatan orang tua sering lahir dari pengalaman bahaya."
+      },
+      {
+        "title": "Rumpelstiltskin",
+        "summary": "Seorang gadis terpaksa menenun jerami menjadi emas dan berutang pada makhluk yang meminta anaknya. Ia selamat karena mengetahui nama makhluk itu.",
+        "takeaway": "Mengetahui kebenaran memberi kuasa atas ancaman."
+      },
+      {
+        "title": "Hutan sebagai Ujian",
+        "summary": "Dalam banyak dongeng Grimm, hutan adalah tempat tersesat sekaligus tempat berubah. Tokoh yang cerdik dan baik hati menemukan jalan pulang.",
+        "takeaway": "Ujian di tempat gelap dapat menyingkap watak seseorang."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "cover": "09.jpg",
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "category": "Gotik",
+    "summary": "Dorian Gray adalah pemuda tampan yang berharap potret dirinya menua sementara ia tetap muda. Keinginan itu terkabul, dan Dorian hidup dalam kesenangan serta kekejaman tanpa jejak di wajahnya. Lukisan itu menyimpan setiap dosa dan kebusukan jiwanya. Novel gotik ini mengkritik pemujaan keindahan dan pelarian dari hati nurani.",
+    "chapters": [
+      {
+        "title": "Potret di Studio Basil",
+        "summary": "Pelukis Basil Hallward menyelesaikan potret Dorian dan mengakui kekagumannya. Lord Henry memengaruhi Dorian dengan gagasan bahwa masa muda adalah segalanya.",
+        "takeaway": "Pujian dan pengaruh buruk bisa mengubah cara seseorang melihat dirinya."
+      },
+      {
+        "title": "Harapan yang Terkabul",
+        "summary": "Dorian berharap tetap muda sementara lukisan menanggung usianya. Ia mulai memperlakukan orang lain sebagai hiburan.",
+        "takeaway": "Keinginan untuk bebas dari akibat perbuatan adalah godaan berbahaya."
+      },
+      {
+        "title": "Sibyl Vane",
+        "summary": "Dorian jatuh cinta pada aktris Sibyl, lalu meninggalkannya dengan kejam ketika aktingnya berubah. Kematian Sibyl menjadi dosa yang mulai tampak di lukisan.",
+        "takeaway": "Cinta yang hanya mencintai citra akan runtuh saat manusia aslinya terlihat."
+      },
+      {
+        "title": "Wajah yang Tetap Muda",
+        "summary": "Bertahun-tahun berlalu, Dorian tetap rupawan sementara potretnya menjadi mengerikan. Ia menyembunyikan lukisan itu dari dunia.",
+        "takeaway": "Yang disembunyikan tidak hilang; ia hanya berpindah tempat."
+      },
+      {
+        "title": "Malam-Malam yang Gelap",
+        "summary": "Dorian mengejar sensasi dan merusak reputasi orang di sekitarnya. Basil mencoba menyadarkannya dan membayarnya dengan nyawa.",
+        "takeaway": "Menolak melihat kesalahan sendiri dapat berujung pada kekerasan."
+      },
+      {
+        "title": "Pisau pada Potret",
+        "summary": "Dorian berusaha menghancurkan lukisan yang menjadi cermin jiwanya. Ia ditemukan tua dan rusak, sementara potret kembali indah.",
+        "takeaway": "Melarikan diri dari hati nurani tidak menghapus akibat perbuatan."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "cover": "10.jpg",
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "category": "Gotik",
+    "summary": "Jonathan Harker datang ke Transylvania untuk urusan tanah dan menjadi tawanan Count Dracula. Sang bangsawan kemudian berlayar ke Inggris, membawa teror kepada Lucy Westenra dan Mina Harker. Professor Van Helsing memimpin sekelompok sahabat untuk memahami dan melawan vampir itu. Novel ini dibangun dari surat, catatan harian, dan laporan yang membuat horor terasa seperti kesaksian.",
+    "chapters": [
+      {
+        "title": "Tamu di Kastel Dracula",
+        "summary": "Jonathan mencatat perjalanan ke kastel terpencil dan keanehan sang count. Ia menyadari dirinya dikunci dan dikelilingi bahaya.",
+        "takeaway": "Tanda-tanda kecil yang diabaikan bisa menjadi peringatan penting."
+      },
+      {
+        "title": "Kapal yang Terdampar",
+        "summary": "Dracula tiba di Inggris melalui kapal yang awaknya hilang. Kengerian berpindah dari kastel jauh ke kota yang ramai.",
+        "takeaway": "Ancaman lama dapat ikut berlayar ke tempat yang merasa aman."
+      },
+      {
+        "title": "Penyakit Lucy",
+        "summary": "Lucy semakin lemah setelah kunjungan malam yang tidak bisa dijelaskan. Sahabat-sahabatnya mencari sebab yang tidak masuk akal bagi ilmu biasa.",
+        "takeaway": "Misteri menuntut keberanian untuk mempertimbangkan penjelasan yang tidak biasa."
+      },
+      {
+        "title": "Van Helsing Membaca Tanda",
+        "summary": "Van Helsing mengenali ciri vampir dan mengumpulkan bukti dari catatan para saksi. Ia menyatukan iman, ilmu, dan kerja sama.",
+        "takeaway": "Menghadapi yang asing lebih mungkin berhasil jika pengetahuan dibagi."
+      },
+      {
+        "title": "Mina dan Hubungan Gelap",
+        "summary": "Mina diserang Dracula dan terhubung dengannya secara batin. Hubungan itu berbahaya, tetapi juga membantu kelompok melacak sang count.",
+        "takeaway": "Luka bisa menjadi petunjuk jika dihadapi bersama, bukan disembunyikan."
+      },
+      {
+        "title": "Pengejaran ke Transylvania",
+        "summary": "Kelompok itu mengejar Dracula kembali ke negerinya sebelum matahari terbenam. Mereka mengakhiri teror dengan keberanian dan pengorbanan.",
+        "takeaway": "Kegelapan paling kuat ketika dihadapi sendirian."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "cover": "11.jpg",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "category": "Gotik",
+    "summary": "Victor Frankenstein, ilmuwan muda, menciptakan makhluk hidup dari bagian tubuh dan kemudian meninggalkannya karena ngeri. Makhluk itu belajar bahasa, kesepian, dan penolakan manusia, lalu menuntut penciptanya bertanggung jawab. Penolakan berubah menjadi balas dendam yang menghancurkan orang-orang yang dicintai Victor. Novel ini bertanya siapa yang sebenarnya menjadi monster.",
+    "chapters": [
+      {
+        "title": "Ambisi Victor",
+        "summary": "Victor terobsesi menemukan rahasia kehidupan dan bekerja sendirian tanpa batas. Ia berhasil, tetapi langsung lari dari ciptaannya.",
+        "takeaway": "Penciptaan tanpa tanggung jawab meninggalkan luka bagi semua pihak."
+      },
+      {
+        "title": "Makhluk yang Ditinggalkan",
+        "summary": "Makhluk itu berkeliaran, takut, dan bingung karena ditolak oleh wajahnya sendiri. Ia mengamati keluarga petani dan belajar tentang kasih serta bahasa.",
+        "takeaway": "Makhluk yang hanya menerima penolakan akan belajar dunia sebagai tempat kejam."
+      },
+      {
+        "title": "Permintaan akan Teman",
+        "summary": "Makhluk itu menemui Victor dan meminta pasangan agar tidak hidup sendirian. Ia berjanji menjauh jika permintaannya dipenuhi.",
+        "takeaway": "Kesepian yang tidak didengar dapat berubah menjadi kemarahan."
+      },
+      {
+        "title": "Janji yang Dipatahkan",
+        "summary": "Victor mulai membuat pasangan, lalu menghancurkannya karena takut. Makhluk itu membalas dengan menyerang orang terdekat Victor.",
+        "takeaway": "Mengkhianati janji kepada yang lemah tetap memiliki akibat."
+      },
+      {
+        "title": "Jejak Kehancuran",
+        "summary": "Sahabat dan keluarga Victor menjadi korban, sementara ia dikejar rasa bersalah. Keduanya terikat sebagai pencipta dan ciptaan.",
+        "takeaway": "Pelarian dari tanggung jawab tidak menghentikan akibatnya."
+      },
+      {
+        "title": "Di Ujung Es",
+        "summary": "Victor mengejar makhluk itu ke utara dan menceritakan kisahnya kepada Kapten Walton. Setelah Victor meninggal, makhluk itu meratapi penciptanya dan pergi ke kegelapan.",
+        "takeaway": "Monster sering lahir dari kesepian dan pengabaian, bukan hanya dari wujud."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "cover": "12.jpg",
+    "title": "The Strange Case of Dr Jekyll and Mr Hyde",
+    "author": "Robert Louis Stevenson",
+    "category": "Gotik",
+    "summary": "Pengacara Utterson menyelidiki hubungan ganjil antara dokter terhormat Henry Jekyll dan Edward Hyde yang kejam. Hyde tampak bebas melakukan kekerasan tanpa rasa malu. Perlahan terungkap bahwa Jekyll menciptakan ramuan yang memisahkan sisi gelap dirinya. Cerita ini menjadi kisah klasik tentang topeng sosial dan sisi manusia yang disangkal.",
+    "chapters": [
+      {
+        "title": "Pintu di Gang Belakang",
+        "summary": "Mr Enfield menceritakan Hyde yang menginjak seorang anak dan membayar ganti rugi dengan cek Jekyll. Utterson mulai curiga pada pintu misterius itu.",
+        "takeaway": "Kejadian kecil yang janggal bisa membuka rahasia besar."
+      },
+      {
+        "title": "Wasiat yang Aneh",
+        "summary": "Jekyll mewariskan hartanya kepada Hyde jika ia hilang atau menghilang lama. Utterson khawatir sahabatnya dikuasai orang jahat.",
+        "takeaway": "Ketakutan seorang sahabat sering dimulai dari dokumen yang tidak masuk akal."
+      },
+      {
+        "title": "Hyde yang Ditakuti",
+        "summary": "Hyde melakukan kekerasan yang mengejutkan kota, termasuk pembunuhan Sir Danvers Carew. Wajahnya sulit digambarkan, tetapi menimbulkan rasa jijik.",
+        "takeaway": "Kejahatan kadang terasa mengerikan karena tampak tanpa penyesalan."
+      },
+      {
+        "title": "Jekyll Mengunci Diri",
+        "summary": "Jekyll menarik diri dan tampak ketakutan di balik jendela. Ia berjanji menjauh dari Hyde, tetapi perubahan itu tidak bertahan.",
+        "takeaway": "Menyembunyikan konflik batin tidak membuatnya selesai."
+      },
+      {
+        "title": "Surat dan Pengakuan",
+        "summary": "Setelah pintu dibuka paksa, ditemukan surat yang menjelaskan percobaan Jekyll. Ramuan itu melepaskan Hyde, yang lama-lama muncul tanpa diminum.",
+        "takeaway": "Sisi yang terus diberi jalan akan semakin sulit dikendalikan."
+      },
+      {
+        "title": "Dua Wajah Satu Orang",
+        "summary": "Jekyll mengakui ia menikmati kebebasan Hyde karena tidak dikenali sebagai dirinya. Pada akhirnya ia tidak bisa kembali menjadi dirinya yang utuh.",
+        "takeaway": "Topeng yang dipakai terlalu lama dapat mengambil alih wajah asli."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "cover": "13.jpg",
+    "title": "Carmilla",
+    "author": "Sheridan Le Fanu",
+    "category": "Gotik",
+    "summary": "Laura tinggal bersama ayahnya di kastel terpencil di Styria. Setelah kecelakaan kereta, gadis misterius bernama Carmilla tinggal bersama mereka. Carmilla penuh kasih sayang yang aneh, sementara gadis-gadis di sekitar desa mulai sakit dan meninggal. Kisah vampir ini mendahului Dracula dan membangun ketegangan dari keintiman yang perlahan menjadi ancaman.",
+    "chapters": [
+      {
+        "title": "Kastel di Styria",
+        "summary": "Laura mengenang masa kecilnya yang sepi dan mimpi tentang seorang perempuan di kamarnya. Ayahnya menunggu tamu yang ternyata tidak datang.",
+        "takeaway": "Kesunyian membuat tanda-tanda aneh terasa lebih dekat."
+      },
+      {
+        "title": "Kecelakaan Kereta",
+        "summary": "Kereta membawa Carmilla dan ibunya mengalami kecelakaan di dekat kastel. Carmilla ditinggal untuk dirawat, dan Laura merasa pernah melihat wajahnya.",
+        "takeaway": "Yang terasa akrab belum tentu aman."
+      },
+      {
+        "title": "Persahabatan yang Mengikat",
+        "summary": "Carmilla menunjukkan kasih yang intens, tetapi juga enggan bercerita tentang asal-usulnya. Ia tidur hingga siang dan menghilang pada malam tertentu.",
+        "takeaway": "Kedekatan yang menuntut rahasia perlu dilihat dengan hati-hati."
+      },
+      {
+        "title": "Wabah di Desa",
+        "summary": "Penduduk desa membicarakan gadis-gadis yang layu setelah dikunjungi sesuatu di malam hari. Laura sendiri mulai lemah dan bermimpi buruk.",
+        "takeaway": "Pola yang berulang adalah petunjuk, bukan kebetulan."
+      },
+      {
+        "title": "Potret Mircalla",
+        "summary": "Sebuah potret lama memperlihatkan wajah yang sama dengan Carmilla. Nama itu adalah anagram, dan keluarga bangsawan lama terkait dengan vampir.",
+        "takeaway": "Masa lalu meninggalkan jejak pada nama dan wajah."
+      },
+      {
+        "title": "Makam di Kapel",
+        "summary": "Ayah Laura dan para ahli menemukan makam Carmilla dan mengakhiri kutukan itu. Laura selamat, tetapi kenangan akan Carmilla tetap menghantuinya.",
+        "takeaway": "Bahaya yang datang sebagai kelembutan tetap perlu dikenali."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "cover": "14.jpg",
+    "title": "The Phantom of the Opera",
+    "author": "Gaston Leroux",
+    "category": "Gotik",
+    "summary": "Di Opera Garnier Paris, para pekerja percaya ada hantu yang tinggal di bawah gedung. Christine Daaé, penyanyi muda, mendengar suara yang ia anggap Malaikat Musik, tetapi suara itu milik Erik, pria bertopeng yang jenius dan terluka. Cinta Erik berubah menjadi penculikan dan tuntutan. Novel ini memadukan misteri, musik, dan tragedi tentang wajah yang ditolak dunia.",
+    "chapters": [
+      {
+        "title": "Desas-Desus di Opera",
+        "summary": "Penari dan pekerja membicarakan hantu opera serta kotak nomor lima. Manajemen baru menganggap itu takhayul sampai kejadian aneh berulang.",
+        "takeaway": "Cerita yang dianggap takhayul kadang menyimpan bahaya nyata."
+      },
+      {
+        "title": "Suara di Balik Dinding",
+        "summary": "Christine mendengar guru misterius yang melatih suaranya. Ia percaya pada Malaikat Musik yang dijanjikan ayahnya.",
+        "takeaway": "Kerinduan dapat membuat seseorang percaya pada suara yang belum dikenal."
+      },
+      {
+        "title": "Raoul dan Kenangan Lama",
+        "summary": "Raoul, teman masa kecil Christine, kembali dan mencintainya. Ia mulai curiga pada pengaruh yang menguasai Christine.",
+        "takeaway": "Cinta yang sehat memberi kebebasan, bukan rasa takut."
+      },
+      {
+        "title": "Wajah di Balik Topeng",
+        "summary": "Christine melihat wajah Erik dan memahami penderitaannya sekaligus ancamannya. Erik menuntut ia memilih tinggal bersamanya.",
+        "takeaway": "Luka masa lalu menjelaskan seseorang, tetapi tidak membenarkan paksaan."
+      },
+      {
+        "title": "Lorong Bawah Tanah",
+        "summary": "Raoul dan orang Persia menyusuri ruang bawah opera yang penuh jebakan. Mereka mencari Christine di kerajaan tersembunyi Erik.",
+        "takeaway": "Menyelamatkan orang lain kadang berarti masuk ke tempat yang dirancang untuk menyesatkan."
+      },
+      {
+        "title": "Pilihan Christine",
+        "summary": "Christine menunjukkan belas kasih kepada Erik tanpa menyerahkan kebebasannya. Erik melepaskannya, dan kisah hantu opera berakhir sebagai tragedi manusia.",
+        "takeaway": "Belas kasih tidak sama dengan menyerahkan diri pada kendali orang lain."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "cover": "15.jpg",
+    "title": "The Shadow of the Wind",
+    "author": "Carlos Ruiz Zafón",
+    "category": "Misteri Gotik",
+    "summary": "Di Barcelona setelah perang saudara, Daniel Sempere dibawa ayahnya ke Pemakaman Buku-Buku yang Dilupakan. Ia memilih novel karya Julián Carax berjudul The Shadow of the Wind. Ketika Daniel mencari buku lain karya penulis itu, ia mendapati seseorang memburu dan membakar karya Carax. Pencarian itu membuka rahasia cinta, dendam, dan kota yang menyimpan luka.",
+    "chapters": [
+      {
+        "title": "Pemakaman Buku",
+        "summary": "Daniel diperkenalkan pada perpustakaan rahasia tempat buku yang dilupakan dijaga. Ia memilih satu buku dan berjanji melindunginya.",
+        "takeaway": "Sebuah buku dapat menjadi janji untuk menjaga ingatan."
+      },
+      {
+        "title": "Pemburu Buku",
+        "summary": "Pria berwajah terbakar mencari Daniel dan ingin menghancurkan novel Carax. Daniel sadar buku itu berbahaya bagi seseorang.",
+        "takeaway": "Yang ingin menghapus cerita sering takut pada kebenaran di dalamnya."
+      },
+      {
+        "title": "Jejak Julián Carax",
+        "summary": "Daniel menelusuri kehidupan Carax melalui teman, kekasih, dan musuhnya. Kisah penulis itu perlahan mencerminkan pencarian Daniel sendiri.",
+        "takeaway": "Mencari seorang penulis berarti membaca kehidupan yang membentuk karyanya."
+      },
+      {
+        "title": "Cinta dan Rahasia Keluarga",
+        "summary": "Masa lalu Carax terkait keluarga kaya, cinta terlarang, dan kekerasan. Barcelona menyimpan rumah-rumah yang menutupi tragedi.",
+        "takeaway": "Kota menyimpan cerita yang tidak tertulis di jalan utamanya."
+      },
+      {
+        "title": "Bayangan yang Membakar",
+        "summary": "Pemburu itu ternyata terhubung erat dengan luka Carax. Dendam membuatnya ingin menghapus setiap jejak penulis tersebut.",
+        "takeaway": "Dendam yang dipelihara lama dapat membakar lebih dari satu kehidupan."
+      },
+      {
+        "title": "Janji untuk Mengingat",
+        "summary": "Daniel memahami harga cinta dan persahabatan di sekitar rahasia itu. Ia tetap menjaga buku dan kelak membawa anaknya ke tempat yang sama.",
+        "takeaway": "Ingatan bertahan ketika ada yang bersedia menjaganya."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "cover": "16.jpg",
+    "title": "Piranesi",
+    "author": "Susanna Clarke",
+    "category": "Fantasi Gelap",
+    "summary": "Piranesi hidup di Rumah besar yang terdiri dari aula tak berujung, patung, dan laut pasang yang masuk ke ruang bawah. Ia mencatat dunia itu dengan tekun dan bertemu satu-satunya orang lain yang ia sebut Yang Lain. Perlahan ia menemukan bahwa ingatannya tidak utuh dan Rumah itu menyimpan rahasia tentang dirinya. Novel ini tenang, misterius, dan penuh rasa kagum.",
+    "chapters": [
+      {
+        "title": "Rumah dan Pasang Laut",
+        "summary": "Piranesi menjelaskan aula, patung, dan jadwal pasang yang ia hafal. Ia merasa bahagia menjadi anak Rumah.",
+        "takeaway": "Perhatian yang tekun dapat membuat tempat asing terasa seperti rumah."
+      },
+      {
+        "title": "Yang Lain",
+        "summary": "Piranesi bertemu Yang Lain dua kali seminggu. Orang itu mencari Pengetahuan besar dan memperlakukan Rumah sebagai teka-teki.",
+        "takeaway": "Dua orang bisa melihat tempat yang sama dengan tujuan yang sangat berbeda."
+      },
+      {
+        "title": "Catatan dan Tulang",
+        "summary": "Piranesi merawat kerangka orang mati dan mencatat setiap temuan. Ia mulai melihat jejak orang yang pernah hidup di sana.",
+        "takeaway": "Menghormati yang telah pergi adalah bagian dari memahami tempat."
+      },
+      {
+        "title": "Pesan dari 16",
+        "summary": "Seseorang meninggalkan pesan yang memperingatkan Piranesi. Ia mulai meragukan cerita yang selama ini ia percaya.",
+        "takeaway": "Peringatan kecil bisa membuka pertanyaan tentang ingatan sendiri."
+      },
+      {
+        "title": "Nama yang Hilang",
+        "summary": "Piranesi menemukan bahwa ia pernah bernama lain dan dibawa ke Rumah melalui tipu daya. Identitasnya kembali sedikit demi sedikit.",
+        "takeaway": "Menemukan nama sendiri adalah bagian dari menemukan kebebasan."
+      },
+      {
+        "title": "Keluar dan Tetap Mengingat",
+        "summary": "Piranesi kembali ke dunia luar, tetapi Rumah tetap hidup di dalam dirinya. Ia membawa rasa kagum itu ke kehidupan barunya.",
+        "takeaway": "Tempat yang membentuk kita tidak sepenuhnya hilang saat kita pergi."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "cover": "17.jpg",
+    "title": "Jonathan Strange & Mr Norrell",
+    "author": "Susanna Clarke",
+    "category": "Fantasi Gelap",
+    "summary": "Di Inggris awal abad ke-19, sihir dianggap telah hilang. Mr Norrell, pesulap teoretis yang posesif, membuktikan sihir masih ada, lalu berusaha mengendalikannya sendirian. Jonathan Strange menjadi murid sekaligus saingannya, lebih berani dan terbuka pada sihir peri yang liar. Novel ini bergaya sejarah alternatif, penuh catatan kaki, tentang ambisi, persahabatan, dan harga memanggil kekuatan kuno.",
+    "chapters": [
+      {
+        "title": "Pesulap dari Hurtfew",
+        "summary": "Mr Norrell mengumpulkan buku sihir dan mengejutkan Inggris dengan keajaiban di York. Ia ingin sihir menjadi terhormat dan berada di bawah kendalinya.",
+        "takeaway": "Pengetahuan yang ditimbun dapat menjadi alat kekuasaan."
+      },
+      {
+        "title": "Perjanjian dengan Peri",
+        "summary": "Norrell menghidupkan Lady Pole dengan bantuan gentleman berambut seperti bulu thistle. Perjanjian itu mengambil sebagian hidup sang lady tanpa sepengetahuannya.",
+        "takeaway": "Pertolongan dari kekuatan licik sering menyembunyikan harga."
+      },
+      {
+        "title": "Jonathan Strange Belajar Sihir",
+        "summary": "Strange menemukan bakat sihir dan menjadi murid Norrell. Ia tidak puas dengan sihir yang hanya aman dan tertutup.",
+        "takeaway": "Murid yang berani bertanya akan melampaui batas gurunya."
+      },
+      {
+        "title": "Perang dan Keajaiban",
+        "summary": "Strange membantu perang melawan Napoleon dengan sihir yang spektakuler. Ketenarannya menyaingi Norrell dan memperlebar perbedaan mereka.",
+        "takeaway": "Keberhasilan di depan umum dapat mengubah persahabatan menjadi persaingan."
+      },
+      {
+        "title": "Kegelapan Peri",
+        "summary": "Dunia peri, ramalan, dan kutukan semakin masuk ke kehidupan manusia. Lady Pole dan Stephen Black terjebak dalam pesta abadi yang melelahkan.",
+        "takeaway": "Keindahan yang tidak memberi jalan pulang adalah penjara."
+      },
+      {
+        "title": "Kegelapan yang Memisahkan",
+        "summary": "Strange dan Norrell terperangkap dalam kegelapan abadi akibat sihir yang mereka bangkitkan. Harapan tersisa pada ramalan bahwa sihir Inggris akan berubah lagi.",
+        "takeaway": "Ambisi menguasai kekuatan kuno dapat mengurung pelakunya sendiri."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "cover": "18.jpg",
+    "title": "The Night Circus",
+    "author": "Erin Morgenstern",
+    "category": "Fantasi Gelap",
+    "summary": "Le Cirque des Rêves hanya dibuka pada malam hari, penuh tenda hitam-putih dan keajaiban yang tampak mustahil. Di baliknya, Celia dan Marco diikat dalam duel sihir oleh guru mereka sejak kecil. Mereka menciptakan atraksi untuk saling mengungguli, lalu jatuh cinta tanpa tahu cara menghentikan permainan. Novel ini tentang keajaiban, pilihan, dan sirkus yang hidup dari mimpi penontonnya.",
+    "chapters": [
+      {
+        "title": "Sirkus yang Datang Tanpa Kabar",
+        "summary": "Sirkus muncul tiba-tiba dan hanya membuka gerbang saat senja. Penonton memasuki dunia hitam-putih yang penuh aroma dan keajaiban.",
+        "takeaway": "Keajaiban terasa lebih kuat ketika datang tanpa penjelasan."
+      },
+      {
+        "title": "Dua Murid yang Dipertandingkan",
+        "summary": "Prospero dan Alexander mengikat Celia dan Marco dalam tantangan yang aturannya tidak dijelaskan. Keduanya tumbuh untuk menjadi senjata dalam permainan guru mereka.",
+        "takeaway": "Permainan yang dipaksakan sejak kecil merampas hak untuk memilih."
+      },
+      {
+        "title": "Tenda-Tenda Ajaib",
+        "summary": "Celia membuat ilusi yang hidup, sementara Marco mengubah sirkus melalui rancangan dan mantra. Setiap atraksi menjadi percakapan rahasia di antara mereka.",
+        "takeaway": "Karya dapat menjadi bahasa ketika kata-kata tidak mungkin diucapkan."
+      },
+      {
+        "title": "Para Pemimpi",
+        "summary": "Penonton setia mengikuti sirkus ke mana pun dan menyebut diri mereka rêveurs. Beberapa orang, seperti Bailey, terseret lebih dalam ke rahasianya.",
+        "takeaway": "Kekaguman dapat mengubah penonton menjadi penjaga sebuah dunia."
+      },
+      {
+        "title": "Cinta di Tengah Duel",
+        "summary": "Celia dan Marco saling jatuh cinta dan mencari cara keluar dari tantangan. Mereka menyadari permainan itu mengorbankan orang di sekitar sirkus.",
+        "takeaway": "Cinta membuat orang melihat biaya dari permainan yang selama ini diterima."
+      },
+      {
+        "title": "Sirkus yang Bertahan",
+        "summary": "Mereka memilih jalan yang mengikat hidup mereka pada sirkus agar dunia itu tetap ada. Keajaiban bertahan, tetapi dengan harga yang mereka tanggung bersama.",
+        "takeaway": "Memilih menjaga keajaiban bisa berarti menerima ikatan seumur hidup."
+      }
+    ]
+  }
+]
